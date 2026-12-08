@@ -1,0 +1,1469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QUICK QR — Where Every Scan Moves You Forward | Free QR &amp; Barcode Generator</title>
+  <meta name="description" content="QUICK QR — Generate. Share. Connect. Create custom QR codes and barcodes online for free. 100% browser-based maker for URLs, Wi-Fi, vCard, WhatsApp, Email, Social Media &amp; Barcodes with gradients, logos, and PNG, JPG, SVG, or WEBP downloads.">
+  <meta name="keywords" content="QUICK QR, Free QR Code Generator, Create QR Code Online, Custom QR Code Maker, Barcode Maker, QR Code with Logo, SVG QR Code Generator, WiFi QR Code Generator">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://quickqr.app/">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='100%25' x2='100%25' y2='0%25'%3E%3Cstop offset='0%25' stop-color='%23F97316'/%3E%3Cstop offset='52%25' stop-color='%23EA580C'/%3E%3Cstop offset='100%25' stop-color='%23FDBA74'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='%23FFFFFF' stroke='%23F3E5D8' stroke-width='1.5'/%3E%3Crect x='10' y='10' width='17' height='17' rx='4' fill='none' stroke='url(%23g)' stroke-width='3.5'/%3E%3Crect x='15.2' y='15.2' width='6.6' height='6.6' rx='1.8' fill='url(%23g)'/%3E%3Crect x='10' y='37' width='17' height='17' rx='4' fill='none' stroke='url(%23g)' stroke-width='3.5'/%3E%3Crect x='15.2' y='42.2' width='6.6' height='6.6' rx='1.8' fill='url(%23g)'/%3E%3Crect x='33' y='10' width='6.5' height='6.5' rx='1.6' fill='url(%23g)'/%3E%3Crect x='47.5' y='10' width='6.5' height='6.5' rx='1.6' fill='url(%23g)'/%3E%3Crect x='33' y='20.5' width='6.5' height='6.5' rx='1.6' fill='url(%23g)'/%3E%3Crect x='47.5' y='22' width='6.5' height='6.5' rx='1.6' fill='url(%23g)'/%3E%3Crect x='33' y='38.5' width='6.5' height='6.5' rx='1.6' fill='url(%23g)'/%3E%3Crect x='47.5' y='38.5' width='6.5' height='6.5' rx='1.6' fill='url(%23g)'/%3E%3Crect x='33' y='47.5' width='6.5' height='6.5' rx='1.6' fill='url(%23g)'/%3E%3Crect x='41.5' y='47.5' width='6.5' height='6.5' rx='1.6' fill='url(%23g)'/%3E%3Cpath d='M15 48L29 33L36 39L52 16M41.5 16H52.5V27' fill='none' stroke='%23FFFFFF' stroke-width='8.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M15 48L29 33L36 39L52 16M41.5 16H52.5V27' fill='none' stroke='url(%23g)' stroke-width='4.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+
+  <!-- OpenGraph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://quickqr.app/">
+  <meta property="og:title" content="QUICK QR — Free QR Code &amp; Barcode Generator | Generate. Share. Connect.">
+  <meta property="og:description" content="Generate custom, high-resolution QR codes and barcodes 100% locally in your browser with soft gradients, 55+ templates, 60+ logos, and instant PNG, JPG, SVG, and WEBP exports.">
+  <meta property="og:site_name" content="QUICK QR">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="QUICK QR — Free QR Code &amp; Barcode Generator | Generate. Share. Connect.">
+  <meta name="twitter:description" content="Generate. Share. Connect. Zero sign-ups, zero paywalls — create custom QR codes and barcodes locally in your browser.">
+
+  <!-- Modern Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Theme Initialization (prevents flash of wrong theme) -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("quickqr-theme");
+        var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        if (saved === "dark" || (!saved && prefersDark)) {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- QR Code Styling, JsBarcode & Lucide Icons (CDN) -->
+  <script src="https://unpkg.com/qr-code-styling@1.6.0-rc.1/lib/qr-code-styling.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jsbarcode@3.11.6/dist/JsBarcode.all.min.js"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- JSON-LD Structured Data: WebApplication, AggregateRating, Reviews & FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "QUICK QR",
+        "alternateName": "QUICK QR — Free QR Code & Barcode Generator",
+        "url": "https://quickqr.app/",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Any",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.9",
+          "bestRating": "5",
+          "worstRating": "1",
+          "ratingCount": "2480"
+        },
+        "review": [
+          {
+            "@type": "Review",
+            "author": { "@type": "Person", "name": "Ayesha Khan" },
+            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
+            "reviewBody": "Created our cafe's instant Wi-Fi QR and custom logo table menu codes in under two minutes. Zero watermarks and scans effortlessly."
+          },
+          {
+            "@type": "Review",
+            "author": { "@type": "Person", "name": "Marcus Vance" },
+            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
+            "reviewBody": "The 55+ curated templates and crisp SVG/PNG vector exports save our marketing team hours on every print campaign."
+          },
+          {
+            "@type": "Review",
+            "author": { "@type": "Person", "name": "Priya Sharma" },
+            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
+            "reviewBody": "Having both a built-in Barcode Maker for EAN-13/CODE128 labels and a UPI payment QR generator in one free tool is unbeatable."
+          },
+          {
+            "@type": "Review",
+            "author": { "@type": "Person", "name": "Daniel Brooks" },
+            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
+            "reviewBody": "We used QUICK QR for vCard networking badges and event RSVPs across 400+ attendees with zero sign-up walls or link expiration."
+          },
+          {
+            "@type": "Review",
+            "author": { "@type": "Person", "name": "Sara Al-Mansoor" },
+            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
+            "reviewBody": "The Logo QR studio automatically adjusts error correction to H, and the dark mode workspace is easy on the eyes during late design sprints."
+          },
+          {
+            "@type": "Review",
+            "author": { "@type": "Person", "name": "Rohan Mehta" },
+            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
+            "reviewBody": "100% client-side privacy with live scannability contrast checks gives our engineering team complete confidence sharing internal links."
+          }
+        ],
+        "description": "Generate. Share. Connect. Create custom, high-resolution QR codes and barcodes 100% client-side with soft gradients, 55+ templates, 60+ logos, and instant PNG, JPG, SVG, and WEBP downloads.",
+        "featureList": [
+          "25 QR code types including URL, Text, Email, Phone, SMS, WhatsApp, WiFi, Location, vCard, Business Card, Social Media, Crypto, UPI, PayPal, Event, Zoom, Spotify, App Store, and Google Play",
+          "Custom foreground/background colors and soft gradients",
+          "Dot styles, corner eye styles, and error correction levels",
+          "Center logo image upload",
+          "High-resolution exports in PNG, JPG, SVG, and WEBP up to 2048px"
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://quickqr.app/"
+          }
+        ]
+      },
+      {
+        "@type": "HowTo",
+        "name": "How to Create a Free Custom QR Code with QUICK QR",
+        "description": "Generate high-resolution, permanent QR codes with logos and gradients directly in your browser.",
+        "step": [
+          { "@type": "HowToStep", "position": 1, "name": "Select QR Type", "text": "Choose from 25 formats including URL, Wi-Fi, vCard, WhatsApp, Email, and UPI." },
+          { "@type": "HowToStep", "position": 2, "name": "Enter Content", "text": "Type your link, Wi-Fi credentials, or contact details with instant validation." },
+          { "@type": "HowToStep", "position": 3, "name": "Customize Style & Logo", "text": "Apply templates, orange or custom gradients, corner shapes, and an optional center logo." },
+          { "@type": "HowToStep", "position": 4, "name": "Download or Save", "text": "Export in PNG, JPG, SVG, or WEBP up to 2048px, or save as a Dynamic QR to your dashboard." }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is this QR Code Generator completely free with no limits?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Every QR code you create and download in PNG, JPG, SVG, or WEBP format is 100% free with zero watermarks, zero sign-ups, and unlimited scans."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do my QR codes ever expire?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Because QUICK QR creates static QR codes directly in your browser without intermediary redirects, your codes work permanently."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is my Wi-Fi password or contact info sent to a server?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Never. All QR encoding, color styling, logo compositing, and exports happen 100% locally in your browser."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which download format should I use: PNG, JPG, SVG, or WEBP?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use SVG for print materials and large banners since vector graphics scale infinitely. Use PNG or WEBP for web and slides, and JPG for lightweight sharing."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I keep a custom QR code with a logo scannable?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Keep strong contrast between dark foreground dots and a light background, and use Quartile (Q) or High (H) error correction when uploading a center logo."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Ambient Mesh Gradient Orbs -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="mesh-orb orb-lavender"></div>
+    <div class="mesh-orb orb-mint"></div>
+    <div class="mesh-orb orb-periwinkle"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- Top Glass Sticky Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="QUICK QR — Generate. Share. Connect.">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="40" height="40" viewBox="0 0 64 64" fill="none">
+            <defs>
+              <linearGradient id="quickqr-header-grad" x1="0%" y1="100%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#F97316"/>
+                <stop offset="52%" stop-color="#EA580C"/>
+                <stop offset="100%" stop-color="#FDBA74"/>
+              </linearGradient>
+            </defs>
+            <rect x="2" y="2" width="60" height="60" rx="14" fill="#FFFFFF" stroke="#F3E5D8" stroke-width="1.5"/>
+            <rect x="10" y="10" width="17" height="17" rx="4" fill="none" stroke="url(#quickqr-header-grad)" stroke-width="3.5"/>
+            <rect x="15.2" y="15.2" width="6.6" height="6.6" rx="1.8" fill="url(#quickqr-header-grad)"/>
+            <rect x="10" y="37" width="17" height="17" rx="4" fill="none" stroke="url(#quickqr-header-grad)" stroke-width="3.5"/>
+            <rect x="15.2" y="42.2" width="6.6" height="6.6" rx="1.8" fill="url(#quickqr-header-grad)"/>
+            <rect x="33" y="10" width="6.5" height="6.5" rx="1.6" fill="url(#quickqr-header-grad)"/>
+            <rect x="47.5" y="10" width="6.5" height="6.5" rx="1.6" fill="url(#quickqr-header-grad)"/>
+            <rect x="33" y="20.5" width="6.5" height="6.5" rx="1.6" fill="url(#quickqr-header-grad)"/>
+            <rect x="47.5" y="22" width="6.5" height="6.5" rx="1.6" fill="url(#quickqr-header-grad)"/>
+            <rect x="33" y="38.5" width="6.5" height="6.5" rx="1.6" fill="url(#quickqr-header-grad)"/>
+            <rect x="47.5" y="38.5" width="6.5" height="6.5" rx="1.6" fill="url(#quickqr-header-grad)"/>
+            <rect x="33" y="47.5" width="6.5" height="6.5" rx="1.6" fill="url(#quickqr-header-grad)"/>
+            <rect x="41.5" y="47.5" width="6.5" height="6.5" rx="1.6" fill="url(#quickqr-header-grad)"/>
+            <rect x="48.5" y="47.5" width="5.5" height="5.5" rx="1.5" fill="url(#quickqr-header-grad)"/>
+            <path d="M15 48L29 33L36 39L52 16M41.5 16H52.5V27" fill="none" stroke="#FFFFFF" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M15 48L29 33L36 39L52 16M41.5 16H52.5V27" fill="none" stroke="url(#quickqr-header-grad)" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>QUICK QR</strong>
+          <small>Generate. Share. Connect.</small>
+        </span>
+      </a>
+
+      <nav class="header-nav" aria-label="Primary Navigation">
+        <a href="#studio" data-nav-action="qr">QR Generator</a>
+        <a href="#customize-studio-card" data-nav-action="logo-qr">Logo QR</a>
+        <a href="#templates-panel" data-nav-action="templates">Templates</a>
+        <a href="#barcode-studio" data-nav-action="barcode">Barcode Maker</a>
+        <a href="#how-to-create" data-nav-action="scroll">How It Works</a>
+        <a href="#faq" data-nav-action="scroll">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="theme-toggle-btn" class="theme-toggle-btn" aria-label="Switch to dark mode" aria-pressed="false" title="Toggle Light / Dark Mode">
+          <svg id="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+          </svg>
+          <svg id="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/>
+          </svg>
+          <span class="theme-toggle-label" id="theme-toggle-text">Dark</span>
+        </button>
+
+        <button type="button" id="mobile-menu-toggle" class="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer">
+          <span class="hamburger-lines" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile / Tablet Navigation Drawer (<= 1023px) -->
+    <div id="mobile-nav-drawer" class="mobile-nav-drawer" hidden>
+      <nav class="container mobile-nav-links" aria-label="Mobile Navigation">
+        <a href="#studio" class="mobile-nav-link" data-nav-action="qr">QR Generator</a>
+        <a href="#customize-studio-card" class="mobile-nav-link" data-nav-action="logo-qr">Logo QR</a>
+        <a href="#templates-panel" class="mobile-nav-link" data-nav-action="templates">Templates</a>
+        <a href="#barcode-studio" class="mobile-nav-link" data-nav-action="barcode">Barcode Maker</a>
+        <a href="#how-to-create" class="mobile-nav-link" data-nav-action="scroll">How It Works</a>
+        <a href="#faq" class="mobile-nav-link" data-nav-action="scroll">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero container" aria-labelledby="hero-heading">
+      <h1 id="hero-heading">
+        Where Every Scan <span class="gradient-text">Moves You Forward</span>
+      </h1>
+      <p class="hero-subtitle">Dynamic QR solutions for modern brands</p>
+      <p class="hero-supporting">
+        Create custom QR codes instantly with 25 built-in formats, 56+ templates, brand logos, and crisp exports up to 2048px — plus a full Barcode Maker.
+      </p>
+    </section>
+
+    <!-- Two-Column QR Studio -->
+    <section id="studio" class="container studio-grid" aria-label="Interactive QR Code Studio">
+      <!-- Left Column: Fixed / Sticky Live Preview & Exports -->
+      <aside class="studio-preview" aria-label="Live QR Code Preview and Export">
+        <div class="glass-card sticky-preview">
+          <div class="preview-step-header">
+            <h2 class="preview-step-title">
+              <span class="step-circle-badge" aria-hidden="true">3</span>
+              <span>Generate &amp; download QR</span>
+            </h2>
+            <p id="preview-meta" class="mono-meta">1000×1000px · ECC M</p>
+          </div>
+
+          <div class="qr-stage">
+            <div id="qr-frame-wrapper" class="qr-frame frame-none">
+              <div id="qr-frame-top" class="qr-frame-banner" hidden>SCAN ME</div>
+              <div id="qr-canvas-container" class="qr-box"></div>
+              <div id="qr-frame-bottom" class="qr-frame-banner" hidden>SCAN ME</div>
+            </div>
+            <div id="qr-invalid-overlay" class="qr-overlay" hidden>
+              <strong>Complete required fields</strong>
+              <p id="qr-overlay-msg">Your QR preview updates instantly as you type.</p>
+            </div>
+          </div>
+
+          <div id="scannability-banner" class="scannability-banner status-good" role="status">
+            <svg class="scannability-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/>
+              <path d="m9 12 2 2 4-4"/>
+            </svg>
+            <span id="scannability-banner-text"><strong>Great!</strong> Your QR code is easy to scan.</span>
+          </div>
+
+          <div class="export-select-grid">
+            <div class="floating-select-box">
+              <label for="qr-export-format" class="floating-select-label">Format</label>
+              <select id="qr-export-format" class="floating-select" aria-label="QR export format">
+                <option value="png" selected>PNG</option>
+                <option value="jpg">JPG</option>
+                <option value="svg">SVG</option>
+                <option value="webp">WEBP</option>
+              </select>
+            </div>
+
+            <div class="floating-select-box">
+              <label for="qr-export-size" class="floating-select-label">Size</label>
+              <select id="qr-export-size" class="floating-select" aria-label="QR export size">
+                <option value="512">512x512 px</option>
+                <option value="1000" selected>1000x1000 px</option>
+                <option value="2048">2048x2048 px</option>
+              </select>
+            </div>
+          </div>
+
+          <button type="button" id="qr-primary-download" class="primary-download-cta">
+            Download QR CODE
+          </button>
+
+          <p class="download-legal-note">
+            By clicking &ldquo;Download QR CODE&rdquo; you agree to our
+            <a href="#terms-modal" class="legal-inline-link" data-open-info-modal="terms-modal">Terms &amp; Conditions</a>.
+            100% free &mdash; zero watermarks.
+          </p>
+        </div>
+      </aside>
+
+      <!-- Right Column: Scrollable Controls & Customization -->
+      <div class="studio-controls">
+        <!-- Card 1: 5x5 QR Type Grid & Dynamic Form Inputs -->
+        <div class="glass-card">
+          <div class="card-top-row">
+            <h2 class="section-label">1. Select QR Code Type</h2>
+            <span class="type-count-badge">25 Formats</span>
+          </div>
+
+          <div class="type-grid" role="tablist" aria-label="Select QR Code Type">
+            <button type="button" role="tab" class="type-card active" data-category="url" aria-selected="true">
+              <i data-lucide="globe"></i><span>URL</span>
+            </button>
+            <button type="button" role="tab" class="type-card" data-category="text" aria-selected="false">
+              <i data-lucide="file-text"></i><span>Text</span>
+            </button>
+            <button type="button" role="tab" class="type-card" data-category="email" aria-selected="false">
+              <i data-lucide="mail"></i><span>Email</span>
+            </button>
+            <button type="button" role="tab" class="type-card" data-category="phone" aria-selected="false">
+              <i data-lucide="phone"></i><span>Phone</span>
+            </button>
+            <button type="button" role="tab" class="type-card" data-category="sms" aria-selected="false">
+              <i data-lucide="message-square"></i><span>SMS</span>
+            </button>
+
+            <button type="button" role="tab" class="type-card" data-category="whatsapp" aria-selected="false">
+              <i data-lucide="message-circle"></i><span>WhatsApp</span>
+            </button>
+            <button type="button" role="tab" class="type-card" data-category="wifi" aria-selected="false">
+              <i data-lucide="wifi"></i><span>WiFi</span>
+            </button>
+            <button type="button" role="tab" class="type-card" data-category="location" aria-selected="false">
+              <i data-lucide="map-pin"></i><span>Location</span>
+            </button>
+            <button type="button" role="tab" class="type-card" data-category="vcard" aria-selected="false">
+              <i data-lucide="contact"></i><span>vCard</span>
+            </button>
+            <button type="button" role="tab" class="type-card" data-category="bcard" aria-selected="false">
+              <i data-lucide="briefcase"></i><span>Business Card</span>
+            </button>
+
+            <button type="button" role="tab" class="type-card" data-category="facebook" aria-selected="false">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg><span>Facebook</span>
+            </button>
+            <button type="button" role="tab" class="type-card" data-category="instagram" aria-selected="false">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg><span>Instagram</span>
+            </button>
+            <button type="button" role="tab" class="type-card" data-category="linkedin" aria-selected="false">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg><span>LinkedIn</span>
+            </button>
+            <button type="button" role="tab" class="type-card" data-category="youtube" aria-selected="false">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3v6z"/></svg><span>YouTube</span>
+            </button>
+            <button type="button" role="tab" class="type-card" data-category="tiktok" aria-selected="false">
+              <i data-lucide="music-2"></i><span>TikTok</span>
+            </button>
+
+            <button type="button" role="tab" class="type-card" data-category="twitter" aria-selected="false">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4l11.733 16h4.267l-11.733 -16z"/><path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"/></svg><span>Twitter (X)</span>
+            </button>
+            <button type="button" role="tab" class="type-card" data-category="bitcoin" aria-selected="false">
+              <i data-lucide="bitcoin"></i><span>Bitcoin</span>
+            </button>
+            <button type="button" role="tab" class="type-card" data-category="ethereum" aria-selected="false">
+              <i data-lucide="coins"></i><span>Ethereum</span>
+            </button>
+            <button type="button" role="tab" class="type-card" data-category="upi" aria-selected="false">
+              <i data-lucide="indian-rupee"></i><span>UPI</span>
+            </button>
+            <button type="button" role="tab" class="type-card" data-category="paypal" aria-selected="false">
+              <i data-lucide="credit-card"></i><span>PayPal</span>
+            </button>
+
+            <button type="button" role="tab" class="type-card" data-category="event" aria-selected="false">
+              <i data-lucide="calendar"></i><span>Event</span>
+            </button>
+            <button type="button" role="tab" class="type-card" data-category="zoom" aria-selected="false">
+              <i data-lucide="video"></i><span>Zoom</span>
+            </button>
+            <button type="button" role="tab" class="type-card" data-category="spotify" aria-selected="false">
+              <i data-lucide="headphones"></i><span>Spotify</span>
+            </button>
+            <button type="button" role="tab" class="type-card" data-category="appstore" aria-selected="false">
+              <i data-lucide="smartphone"></i><span>App Store</span>
+            </button>
+            <button type="button" role="tab" class="type-card" data-category="playstore" aria-selected="false">
+              <i data-lucide="play"></i><span>Google Play</span>
+            </button>
+          </div>
+
+          <div class="divider"></div>
+
+          <div class="card-top-row">
+            <h2 class="section-label">Enter Content</h2>
+            <span id="active-type-label" class="active-type-pill">URL</span>
+          </div>
+
+          <div id="dynamic-form-container" class="dynamic-form"></div>
+
+          <!-- Status / Validation Banner -->
+          <div id="validation-banner" class="status-banner status-ok" role="status">
+            <span id="validation-text">Ready — live QR updated</span>
+          </div>
+        </div>
+
+        <!-- Card 2: Customize Studio (Classic QR vs Logo QR + 55+ Templates) -->
+        <div class="glass-card" id="customize-studio-card">
+          <div class="card-top-row">
+            <h2 class="section-label">2. Customize Studio</h2>
+            <button type="button" id="reset-style-btn" class="btn-ghost-sm">Reset</button>
+          </div>
+
+          <!-- Classic QR vs Logo QR Radio Cards -->
+          <div class="qr-mode-grid" role="radiogroup" aria-label="QR Design Mode">
+            <button type="button" role="radio" aria-checked="true" class="qr-mode-card active" data-qr-mode="classic">
+              <span class="qr-mode-thumb classic-thumb" aria-hidden="true">
+                <svg viewBox="0 0 36 36" fill="none">
+                  <rect x="2" y="2" width="11" height="11" rx="2" stroke="#18181B" stroke-width="2.2"/>
+                  <rect x="5.5" y="5.5" width="4" height="4" rx="1" fill="#18181B"/>
+                  <rect x="23" y="2" width="11" height="11" rx="2" stroke="#18181B" stroke-width="2.2"/>
+                  <rect x="26.5" y="5.5" width="4" height="4" rx="1" fill="#18181B"/>
+                  <rect x="2" y="23" width="11" height="11" rx="2" stroke="#18181B" stroke-width="2.2"/>
+                  <rect x="5.5" y="26.5" width="4" height="4" rx="1" fill="#18181B"/>
+                  <rect x="17" y="17" width="5" height="5" rx="1.2" fill="#EA580C"/>
+                  <rect x="24" y="17" width="4" height="4" rx="1" fill="#F97316"/>
+                  <rect x="17" y="25" width="4" height="4" rx="1" fill="#F97316"/>
+                  <rect x="25" y="25" width="7" height="7" rx="1.5" fill="#EA580C"/>
+                </svg>
+              </span>
+              <span class="qr-mode-info">
+                <strong>Classic QR</strong>
+                <small>Clean dots, gradients &amp; frames</small>
+              </span>
+            </button>
+
+            <button type="button" role="radio" aria-checked="false" class="qr-mode-card logo-mode-card" data-qr-mode="logo">
+              <span class="qr-mode-thumb logo-thumb" aria-hidden="true">
+                <svg viewBox="0 0 36 36" fill="none">
+                  <rect x="2" y="2" width="11" height="11" rx="3" stroke="#F97316" stroke-width="2.2"/>
+                  <circle cx="7.5" cy="7.5" r="2.2" fill="#F97316"/>
+                  <rect x="23" y="2" width="11" height="11" rx="3" stroke="#F97316" stroke-width="2.2"/>
+                  <circle cx="28.5" cy="7.5" r="2.2" fill="#F97316"/>
+                  <rect x="2" y="23" width="11" height="11" rx="3" stroke="#EA580C" stroke-width="2.2"/>
+                  <circle cx="7.5" cy="28.5" r="2.2" fill="#EA580C"/>
+                  <rect x="12" y="12" width="12" height="12" rx="4" fill="#ffffff" stroke="#FB923C" stroke-width="1.5"/>
+                  <path d="M18 14.5l1.1 2.2 2.4.35-1.75 1.7.4 2.4-2.15-1.15-2.15 1.15.4-2.4-1.75-1.7 2.4-.35z" fill="#F97316"/>
+                </svg>
+              </span>
+              <span class="qr-mode-info">
+                <span class="mode-title-row">
+                  <strong>Logo QR</strong>
+                  <span class="new-badge">&#10024; NEW</span>
+                </span>
+                <small>Center brand badge &amp; ECC H</small>
+              </span>
+            </button>
+          </div>
+
+          <!-- Customize Sub-Tabs -->
+          <div class="studio-subtabs" role="tablist" aria-label="Customize Sections">
+            <button type="button" role="tab" class="subtab-btn active" data-subtab="templates" aria-selected="true">Templates &amp; Frames</button>
+            <button type="button" role="tab" class="subtab-btn" data-subtab="shapes" aria-selected="false">Shapes &amp; Colors</button>
+            <button type="button" role="tab" class="subtab-btn" data-subtab="logo" aria-selected="false">Logo</button>
+            <button type="button" role="tab" class="subtab-btn" data-subtab="level" aria-selected="false">Level</button>
+          </div>
+
+          <!-- Sub-Tab 1: Templates & Frames -->
+          <div class="subtab-panel active" id="subtab-templates">
+            <div class="sub-panel" id="templates-panel">
+              <div class="card-top-row">
+                <span class="sub-title">Pre-Made Templates</span>
+                <span class="mini-count">56 Curated</span>
+              </div>
+              <div class="quick-strip" id="quick-templates-strip"></div>
+            </div>
+
+            <div class="sub-panel">
+              <div class="card-top-row">
+                <span class="sub-title">Frames Library</span>
+                <span class="mini-count">22 Frames</span>
+              </div>
+              <div class="quick-strip" id="quick-frames-strip"></div>
+
+              <div class="field-grid-2 frame-custom-row">
+                <div class="field">
+                  <label for="input-frame-text">Frame Label Text</label>
+                  <input id="input-frame-text" type="text" value="SCAN ME" maxlength="22" placeholder="SCAN ME">
+                </div>
+                <label class="color-box">
+                  <span>Frame Color</span>
+                  <span class="color-right">
+                    <code id="frame-color-hex">#F97316</code>
+                    <input id="input-frame-color" type="color" value="#F97316" aria-label="Frame accent color">
+                  </span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sub-Tab 2: Shapes & Colors -->
+          <div class="subtab-panel" id="subtab-shapes">
+            <!-- Quick Palette Presets -->
+            <div class="field">
+              <label>Quick Brand Palettes</label>
+              <div class="preset-grid">
+                <button type="button" class="preset-btn" data-preset="indigo-mist">
+                  <span class="swatch" style="background: linear-gradient(135deg, #F97316, #C2410C, #9A3412)"></span>
+                  Tangerine Glow
+                </button>
+                <button type="button" class="preset-btn" data-preset="periwinkle-slate">
+                  <span class="swatch" style="background: #18181B"></span>
+                  Obsidian Ink
+                </button>
+                <button type="button" class="preset-btn" data-preset="aurora-mint">
+                  <span class="swatch" style="background: linear-gradient(135deg, #C2410C, #EA580C)"></span>
+                  Sunset Coral
+                </button>
+                <button type="button" class="preset-btn" data-preset="lavender-plum">
+                  <span class="swatch" style="background: linear-gradient(135deg, #18181B, #C2410C)"></span>
+                  Ember Charcoal
+                </button>
+              </div>
+            </div>
+
+            <!-- Colors & Gradient -->
+            <div class="sub-panel">
+              <div class="card-top-row">
+                <span class="sub-title">Colors &amp; Soft Gradient</span>
+                <label class="checkbox-row">
+                  <input id="toggle-gradient" type="checkbox" checked>
+                  <span>Foreground Gradient</span>
+                </label>
+              </div>
+
+              <div class="color-grid">
+                <label class="color-box" id="fg-solid-wrap" hidden>
+                  <span>Foreground</span>
+                  <span class="color-right">
+                    <code id="fg-hex">#18181B</code>
+                    <input id="input-fg-color" type="color" value="#18181B" aria-label="Foreground color">
+                  </span>
+                </label>
+
+                <label class="color-box" id="grad-start-wrap">
+                  <span>Gradient Start</span>
+                  <span class="color-right">
+                    <code id="grad-start-hex">#C2410C</code>
+                    <input id="input-grad-start" type="color" value="#C2410C" aria-label="Gradient start color">
+                  </span>
+                </label>
+
+                <label class="color-box" id="grad-end-wrap">
+                  <span>Gradient End</span>
+                  <span class="color-right">
+                    <code id="grad-end-hex">#9A3412</code>
+                    <input id="input-grad-end" type="color" value="#9A3412" aria-label="Gradient end color">
+                  </span>
+                </label>
+
+                <label class="color-box">
+                  <span>Background</span>
+                  <span class="color-right">
+                    <code id="bg-hex">#FFFFFF</code>
+                    <input id="input-bg-color" type="color" value="#FFFFFF" aria-label="Background color">
+                  </span>
+                </label>
+
+                <div class="color-box" id="grad-options-wrap">
+                  <div class="segmented-control compact">
+                    <button type="button" class="seg-btn active" data-grad-type="linear">Linear</button>
+                    <button type="button" class="seg-btn" data-grad-type="radial">Radial</button>
+                  </div>
+                  <div class="angle-wrap" id="grad-angle-wrap">
+                    <code id="grad-angle-val">135°</code>
+                    <input id="input-grad-angle" type="range" min="0" max="360" step="15" value="135" aria-label="Gradient angle">
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Dot & Corner Eye Styles -->
+            <div class="sub-panel">
+              <div class="field">
+                <label>Dot Style</label>
+                <div class="option-grid-3">
+                  <button type="button" class="opt-btn" data-dot="square">Square</button>
+                  <button type="button" class="opt-btn active" data-dot="rounded">Rounded</button>
+                  <button type="button" class="opt-btn" data-dot="dots">Dots</button>
+                  <button type="button" class="opt-btn" data-dot="classy">Classy</button>
+                  <button type="button" class="opt-btn" data-dot="classy-rounded">Classy Round</button>
+                  <button type="button" class="opt-btn" data-dot="extra-rounded">Extra Round</button>
+                </div>
+              </div>
+
+              <div class="field-grid-2">
+                <div class="field">
+                  <label>Corner Eye Frame</label>
+                  <div class="option-grid-3">
+                    <button type="button" class="opt-btn" data-corner-square="square">Sharp</button>
+                    <button type="button" class="opt-btn active" data-corner-square="extra-rounded">Rounded</button>
+                    <button type="button" class="opt-btn" data-corner-square="dot">Circle</button>
+                  </div>
+                </div>
+                <div class="field">
+                  <label>Corner Eye Center</label>
+                  <div class="option-grid-2">
+                    <button type="button" class="opt-btn" data-corner-dot="square">Square</button>
+                    <button type="button" class="opt-btn active" data-corner-dot="dot">Dot</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sub-Tab 3: Logo QR Studio -->
+          <div class="subtab-panel" id="subtab-logo">
+            <!-- Full-Width Upload Logo Button -->
+            <div class="sub-panel">
+              <label id="logo-dropzone" class="logo-upload-btn" for="input-logo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 19V5"></path>
+                  <path d="m5 12 7-7 7 7"></path>
+                </svg>
+                <span>Upload Logo</span>
+              </label>
+              <input id="input-logo" type="file" class="sr-only-file" accept="image/svg+xml,image/png,image/jpeg,image/jpg,image/webp">
+
+              <p class="logo-info-banner">
+                Supported Formats: SVG (Recommended), PNG, JPEG, JPG. Vector QR Format Is Available When Uploading A Logo In SVG.
+              </p>
+
+              <div id="logo-preview-state" class="logo-active" hidden>
+                <img id="logo-thumb" alt="Center logo preview">
+                <div class="logo-meta">
+                  <span id="logo-filename">logo.png</span>
+                  <small>Center logo active</small>
+                </div>
+                <button type="button" id="remove-logo-btn" class="btn-danger-sm">Remove</button>
+              </div>
+            </div>
+
+            <!-- Logo Size Slider + White Padding Toggle -->
+            <div class="sub-panel">
+              <div class="slider-label-row">
+                <label for="input-logo-size">Logo Size</label>
+                <code id="logo-size-val">0.30</code>
+              </div>
+              <input id="input-logo-size" type="range" min="0.15" max="0.45" step="0.01" value="0.30" aria-label="Logo size">
+              <label class="checkbox-row">
+                <input id="toggle-logo-badge" type="checkbox" checked>
+                <span>White rounded background padding</span>
+              </label>
+            </div>
+
+            <!-- Quick-Select Logo Strip -->
+            <div class="sub-panel">
+              <div class="card-top-row">
+                <span class="sub-title">Quick-Select Logo</span>
+                <span class="mini-count">60+ Icons</span>
+              </div>
+              <div id="logo-quick-strip" class="logo-quick-strip"></div>
+            </div>
+          </div>
+
+          <!-- Sub-Tab 4: Error Correction Level -->
+          <div class="subtab-panel" id="subtab-level">
+            <div class="sub-panel">
+              <div class="field">
+                <label>Error Correction Level</label>
+                <div class="option-grid-4">
+                  <button type="button" class="opt-btn" data-ecc="L">L (7%)</button>
+                  <button type="button" class="opt-btn active" data-ecc="M">M (15%)</button>
+                  <button type="button" class="opt-btn" data-ecc="Q">Q (25%)</button>
+                  <button type="button" class="opt-btn" data-ecc="H">H (30%)</button>
+                </div>
+              </div>
+              <p class="field-hint">
+                <strong>Tip:</strong> Higher levels let scanners recover up to 30% of obscured modules. <strong>Logo QR</strong> mode automatically selects <strong>H (30%)</strong> for reliable scanning with center badges.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dedicated Barcode Maker Workspace -->
+    <section id="barcode-studio" class="container studio-grid" aria-label="Barcode Maker Workspace" hidden>
+      <aside class="studio-preview" aria-label="Live Barcode Preview and Export">
+        <div class="glass-card sticky-preview">
+          <div class="preview-header">
+            <div>
+              <h2>Live Barcode Preview</h2>
+              <p id="barcode-meta" class="mono-meta">CODE128 · 2px × 100px</p>
+            </div>
+            <span id="barcode-badge" class="scan-badge scan-optimal">Valid Format</span>
+          </div>
+
+          <div class="barcode-stage">
+            <svg id="barcode-svg" aria-label="Generated barcode"></svg>
+            <div id="barcode-invalid-overlay" class="qr-overlay" hidden>
+              <strong>Invalid barcode input</strong>
+              <p id="barcode-overlay-msg">Check the required digits/characters for this format.</p>
+            </div>
+          </div>
+
+          <div class="barcode-download-area">
+            <div class="download-top">
+              <span>Export Format</span>
+              <small>Vector &amp; high-DPI raster</small>
+            </div>
+            <div class="barcode-format-pills" role="radiogroup" aria-label="Barcode export format">
+              <button type="button" role="radio" aria-checked="true" class="bc-format-pill active" data-bc-format="png">PNG</button>
+              <button type="button" role="radio" aria-checked="false" class="bc-format-pill" data-bc-format="jpg">JPG</button>
+              <button type="button" role="radio" aria-checked="false" class="bc-format-pill" data-bc-format="svg">SVG</button>
+            </div>
+            <button type="button" id="barcode-primary-download" class="primary-download-cta barcode-primary-cta">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <line x1="12" x2="12" y1="15" y2="3"/>
+              </svg>
+              <span>Download Barcode (<span id="barcode-dl-fmt-label">PNG</span>)</span>
+            </button>
+          </div>
+        </div>
+      </aside>
+
+      <div class="studio-controls">
+        <div class="glass-card">
+          <div class="card-top-row">
+            <h2 class="section-label">1. Select Barcode Format &amp; Data</h2>
+            <button type="button" id="barcode-sample-btn" class="btn-ghost-sm">Use Sample</button>
+          </div>
+
+          <div class="field-grid-2">
+            <div class="field">
+              <label for="barcode-format">Barcode Standard</label>
+              <select id="barcode-format">
+                <option value="CODE128" selected>CODE128 (General / Logistics)</option>
+                <option value="EAN13">EAN-13 (Retail Products)</option>
+                <option value="EAN8">EAN-8 (Compact Retail)</option>
+                <option value="UPC">UPC-A (US Retail)</option>
+                <option value="CODE39">CODE39 (Inventory / ID)</option>
+                <option value="ITF14">ITF-14 (Shipping Cartons)</option>
+                <option value="MSI">MSI (Warehouse)</option>
+                <option value="pharmacode">Pharmacode (Pharma)</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="barcode-value">Barcode Data</label>
+              <input id="barcode-value" type="text" class="input-mono" value="QUICK-QR-2026" placeholder="Enter barcode data">
+            </div>
+          </div>
+
+          <div id="barcode-status-banner" class="status-banner status-ok" role="status">
+            <span id="barcode-status-text">Valid CODE128 barcode generated</span>
+          </div>
+        </div>
+
+        <div class="glass-card">
+          <h2 class="section-label">2. Dimensions &amp; Styling</h2>
+
+          <div class="sub-panel">
+            <div class="barcode-sliders-grid">
+              <div class="slider-subcard">
+                <div class="slider-label-row">
+                  <label for="barcode-width">Bar Width</label>
+                  <code id="barcode-width-val" class="slider-pill-badge">2 px</code>
+                </div>
+                <input id="barcode-width" type="range" min="1" max="4" step="0.5" value="2">
+              </div>
+
+              <div class="slider-subcard">
+                <div class="slider-label-row">
+                  <label for="barcode-height">Bar Height</label>
+                  <code id="barcode-height-val" class="slider-pill-badge">100 px</code>
+                </div>
+                <input id="barcode-height" type="range" min="40" max="180" step="10" value="100">
+              </div>
+
+              <div class="slider-subcard">
+                <div class="slider-label-row">
+                  <label for="barcode-margin">Quiet Zone Margin</label>
+                  <code id="barcode-margin-val" class="slider-pill-badge">14 px</code>
+                </div>
+                <input id="barcode-margin" type="range" min="0" max="32" step="2" value="14">
+              </div>
+            </div>
+
+            <div class="color-grid">
+              <label class="color-box">
+                <span>Bar Color</span>
+                <span class="color-right">
+                  <code id="barcode-line-hex">#18181B</code>
+                  <input id="barcode-line-color" type="color" value="#18181B" aria-label="Barcode line color">
+                </span>
+              </label>
+
+              <label class="color-box">
+                <span>Background</span>
+                <span class="color-right">
+                  <code id="barcode-bg-hex">#FFFFFF</code>
+                  <input id="barcode-bg-color" type="color" value="#FFFFFF" aria-label="Barcode background color">
+                </span>
+              </label>
+            </div>
+
+            <label class="checkbox-row">
+              <input id="barcode-display-text" type="checkbox" checked>
+              <span>Show human-readable text below bars</span>
+            </label>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How to Create a QR Code Guide -->
+    <section id="how-to-create" class="container content-section" aria-labelledby="guide-heading">
+      <div class="glass-card guide-card">
+        <span class="section-pill">Step-by-Step Guide</span>
+        <h2 id="guide-heading">How to Create a Free Custom QR Code</h2>
+        <p class="section-intro">
+          Generate crisp, permanent QR codes directly in your browser with no accounts, tracking links, or watermarks.
+        </p>
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="step-num">STEP 01</span>
+            <h3>Choose Your Category</h3>
+            <p>Select Website URL, Plain Text, Wi-Fi, vCard Contact, Email, WhatsApp / SMS, or Social Media.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">STEP 02</span>
+            <h3>Enter Your Details</h3>
+            <p>Type your link or credentials. Web URLs automatically add <code>https://</code> if omitted.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">STEP 03</span>
+            <h3>Style &amp; Add a Logo</h3>
+            <p>Pick soft gradients, dot patterns, corner eye shapes, error correction, and an optional center logo.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">STEP 04</span>
+            <h3>Download Up to 2048px</h3>
+            <p>Check the live scannability badge and export in PNG, JPG, SVG, or WEBP with one click.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Category Use Cases -->
+    <section id="use-cases" class="container content-section" aria-labelledby="use-cases-heading">
+      <span class="section-pill pill-mint">25 Built-In Formats</span>
+      <h2 id="use-cases-heading">QR Code Use Cases by Category</h2>
+      <div class="usecase-grid">
+        <article class="glass-card mini-card">
+          <h3>Website &amp; Landing Pages</h3>
+          <p>Connect flyers, menus, and product packaging straight to web pages with automatic HTTPS formatting.</p>
+        </article>
+        <article class="glass-card mini-card">
+          <h3>Instant Guest Wi-Fi</h3>
+          <p>Let visitors join WPA/WPA2 or open networks in one camera scan without typing passwords.</p>
+        </article>
+        <article class="glass-card mini-card">
+          <h3>Digital vCard Contacts</h3>
+          <p>Share name, phone, email, company, and website so contacts save directly on iOS and Android.</p>
+        </article>
+        <article class="glass-card mini-card">
+          <h3>WhatsApp &amp; SMS</h3>
+          <p>Open pre-filled WhatsApp or SMS conversations for customer support, bookings, or RSVPs.</p>
+        </article>
+        <article class="glass-card mini-card">
+          <h3>Email &amp; Social Profiles</h3>
+          <p>Pre-populate email inquiries or link directly to Instagram, YouTube, TikTok, LinkedIn, and X.</p>
+        </article>
+        <article class="glass-card mini-card">
+          <h3>Plain Text &amp; Coupons</h3>
+          <p>Encode promo codes, serial IDs, or offline instructions readable without an internet connection.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5-Star Customer Reviews & Ratings Section -->
+    <section id="reviews" class="container content-section reviews-section" aria-labelledby="reviews-heading">
+      <div class="glass-card guide-card reviews-summary">
+        <div class="reviews-score-block">
+          <span class="section-pill pill-mint">Trusted Worldwide</span>
+          <h2 id="reviews-heading" hidden>Customer Reviews &amp; 5-Star Ratings</h2>
+          <div class="reviews-big-score">
+            <strong id="overall-rating-score">4.9</strong>
+            <span>/ 5.0</span>
+          </div>
+          <div class="gold-stars" aria-label="4.9 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <span class="reviews-count-badge" id="reviews-count-badge">Based on 2,480+ verified creators &amp; businesses</span>
+        </div>
+
+        <div class="rating-bars" aria-label="Rating breakdown">
+          <div class="rating-bar-row">
+            <span>5&#9733;</span>
+            <div class="rating-bar-track"><div class="rating-bar-fill" style="width: 92%"></div></div>
+            <span class="rating-bar-pct">92%</span>
+          </div>
+          <div class="rating-bar-row">
+            <span>4&#9733;</span>
+            <div class="rating-bar-track"><div class="rating-bar-fill" style="width: 6%"></div></div>
+            <span class="rating-bar-pct">6%</span>
+          </div>
+          <div class="rating-bar-row">
+            <span>3&#9733;</span>
+            <div class="rating-bar-track"><div class="rating-bar-fill" style="width: 2%"></div></div>
+            <span class="rating-bar-pct">2%</span>
+          </div>
+          <div class="rating-bar-row">
+            <span>2&#9733;</span>
+            <div class="rating-bar-track"><div class="rating-bar-fill" style="width: 0%"></div></div>
+            <span class="rating-bar-pct">0%</span>
+          </div>
+          <div class="rating-bar-row">
+            <span>1&#9733;</span>
+            <div class="rating-bar-track"><div class="rating-bar-fill" style="width: 0%"></div></div>
+            <span class="rating-bar-pct">0%</span>
+          </div>
+        </div>
+
+        <div class="reviews-cta-col">
+          <button type="button" id="toggle-review-form-btn" class="rate-cta-btn" aria-expanded="false" aria-controls="review-form-card">
+            <span>&#9733; Rate QUICK QR</span>
+          </button>
+          <small class="field-hint">Share your experience in seconds</small>
+        </div>
+      </div>
+
+      <!-- Interactive Write a Review Mini-Form -->
+      <div id="review-form-card" class="glass-card review-form-card" hidden>
+        <div class="review-form-header">
+          <h3>Write a Quick Review</h3>
+          <button type="button" id="cancel-review-btn" class="btn-ghost-sm">Cancel</button>
+        </div>
+        <form id="review-submit-form" novalidate>
+          <div class="field-grid-2">
+            <div class="field span-2">
+              <label>Your Rating</label>
+              <div class="star-picker" id="review-star-picker" role="radiogroup" aria-label="Select rating from 1 to 5 stars">
+                <button type="button" class="star-pick-btn active" data-star="1" aria-label="1 star">&#9733;</button>
+                <button type="button" class="star-pick-btn active" data-star="2" aria-label="2 stars">&#9733;</button>
+                <button type="button" class="star-pick-btn active" data-star="3" aria-label="3 stars">&#9733;</button>
+                <button type="button" class="star-pick-btn active" data-star="4" aria-label="4 stars">&#9733;</button>
+                <button type="button" class="star-pick-btn active" data-star="5" aria-label="5 stars">&#9733;</button>
+              </div>
+            </div>
+            <div class="field">
+              <label for="review-name">Your Name</label>
+              <input id="review-name" type="text" placeholder="e.g. Alex Rivera" maxlength="60" required>
+            </div>
+            <div class="field">
+              <label for="review-role">Role / Business (Optional)</label>
+              <input id="review-role" type="text" placeholder="e.g. Studio Owner" maxlength="60">
+            </div>
+            <div class="field span-2">
+              <label for="review-comment">Your Review</label>
+              <textarea id="review-comment" rows="3" placeholder="Tell others how you use QUICK QR..." maxlength="320" required></textarea>
+            </div>
+          </div>
+          <div id="review-form-status" class="status-banner status-err" hidden></div>
+          <div class="review-form-actions">
+            <button type="submit" class="btn-primary-sm">Post Review</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- 6 Verified User Review Cards (3x2 Grid) -->
+      <div id="reviews-grid" class="reviews-grid">
+        <article class="glass-card review-card">
+          <div>
+            <div class="review-card-top">
+              <div class="gold-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <span class="verified-user-badge">Verified Free User</span>
+            </div>
+            <p class="review-quote">&ldquo;Created our cafe&rsquo;s instant Wi-Fi QR and custom logo table menu codes in under two minutes. Zero watermarks and guests scan them effortlessly.&rdquo;</p>
+          </div>
+          <div class="reviewer-row">
+            <span class="reviewer-avatar" aria-hidden="true">AK</span>
+            <div class="reviewer-meta">
+              <strong>Ayesha Khan</strong>
+              <small>Cafe Owner</small>
+            </div>
+          </div>
+        </article>
+
+        <article class="glass-card review-card">
+          <div>
+            <div class="review-card-top">
+              <div class="gold-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <span class="verified-user-badge">Verified Free User</span>
+            </div>
+            <p class="review-quote">&ldquo;The 55+ curated templates and crisp SVG/PNG vector exports save our marketing team hours on every print flyer and billboard campaign.&rdquo;</p>
+          </div>
+          <div class="reviewer-row">
+            <span class="reviewer-avatar" aria-hidden="true">MV</span>
+            <div class="reviewer-meta">
+              <strong>Marcus Vance</strong>
+              <small>Digital Marketer</small>
+            </div>
+          </div>
+        </article>
+
+        <article class="glass-card review-card">
+          <div>
+            <div class="review-card-top">
+              <div class="gold-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <span class="verified-user-badge">Verified Free User</span>
+            </div>
+            <p class="review-quote">&ldquo;Having both a built-in Barcode Maker for EAN-13 &amp; CODE128 shipping labels and a UPI payment QR generator in one free tool is unbeatable.&rdquo;</p>
+          </div>
+          <div class="reviewer-row">
+            <span class="reviewer-avatar" aria-hidden="true">PS</span>
+            <div class="reviewer-meta">
+              <strong>Priya Sharma</strong>
+              <small>E-Commerce Seller</small>
+            </div>
+          </div>
+        </article>
+
+        <article class="glass-card review-card">
+          <div>
+            <div class="review-card-top">
+              <div class="gold-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <span class="verified-user-badge">Verified Free User</span>
+            </div>
+            <p class="review-quote">&ldquo;We generated vCard networking badges and Event RSVP QR codes for 400+ attendees with zero sign-up paywalls or link expiration headaches.&rdquo;</p>
+          </div>
+          <div class="reviewer-row">
+            <span class="reviewer-avatar" aria-hidden="true">DB</span>
+            <div class="reviewer-meta">
+              <strong>Daniel Brooks</strong>
+              <small>Event Organizer</small>
+            </div>
+          </div>
+        </article>
+
+        <article class="glass-card review-card">
+          <div>
+            <div class="review-card-top">
+              <div class="gold-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <span class="verified-user-badge">Verified Free User</span>
+            </div>
+            <p class="review-quote">&ldquo;The Logo QR studio automatically locks in ECC H for reliable scanning, and the dark mode workspace feels super clean during late design sprints.&rdquo;</p>
+          </div>
+          <div class="reviewer-row">
+            <span class="reviewer-avatar" aria-hidden="true">SA</span>
+            <div class="reviewer-meta">
+              <strong>Sara Al-Mansoor</strong>
+              <small>Graphic Designer</small>
+            </div>
+          </div>
+        </article>
+
+        <article class="glass-card review-card">
+          <div>
+            <div class="review-card-top">
+              <div class="gold-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <span class="verified-user-badge">Verified Free User</span>
+            </div>
+            <p class="review-quote">&ldquo;100% client-side browser privacy paired with instant scannability contrast checks gives our team total confidence generating internal QR links.&rdquo;</p>
+          </div>
+          <div class="reviewer-row">
+            <span class="reviewer-avatar" aria-hidden="true">RM</span>
+            <div class="reviewer-meta">
+              <strong>Rohan Mehta</strong>
+              <small>Tech Startup Founder</small>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Interactive FAQ Accordion -->
+    <section id="faq" class="container content-section" aria-labelledby="faq-heading">
+      <div class="glass-card guide-card">
+        <span class="section-pill">Frequently Asked Questions</span>
+        <h2 id="faq-heading">Common Questions About Free QR Codes</h2>
+        <div class="faq-list">
+          <article class="faq-item open">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="true">
+                <span>Is this QR Code Generator completely free with no limits?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div class="faq-answer">
+              <p>Yes. Every QR code you create and download in PNG, JPG, SVG, or WEBP format is 100% free with zero watermarks, zero sign-ups, and unlimited scans.</p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>Do my QR codes ever expire?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div class="faq-answer">
+              <p>No. Because QUICK QR creates static QR codes directly in your browser without intermediary redirects, your codes work permanently.</p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>Is my Wi-Fi password or contact info sent to a server?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div class="faq-answer">
+              <p>Never. All QR encoding, color styling, logo compositing, and exports happen 100% locally in your browser.</p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>Which download format should I use: PNG, JPG, SVG, or WEBP?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div class="faq-answer">
+              <p>Use SVG for print materials and large banners since vector graphics scale infinitely. Use PNG or WEBP for web and slides, and JPG for lightweight sharing.</p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>How do I keep a custom QR code with a logo scannable?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div class="faq-answer">
+              <p>Keep strong contrast between dark foreground dots and a light background, and use Quartile (Q) or High (H) error correction when uploading a center logo.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer">
+    <div class="footer-accent-line" aria-hidden="true"></div>
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Column 1: Brand & Mission -->
+        <div class="footer-col footer-col-brand">
+          <a href="#top" class="footer-brand" aria-label="QUICK QR Home">
+            <span class="footer-brand-mark" aria-hidden="true">
+              <svg width="38" height="38" viewBox="0 0 64 64" fill="none">
+                <defs>
+                  <linearGradient id="quickqr-footer-grad" x1="0%" y1="100%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#F97316"/>
+                    <stop offset="52%" stop-color="#EA580C"/>
+                    <stop offset="100%" stop-color="#FDBA74"/>
+                  </linearGradient>
+                </defs>
+                <rect x="2" y="2" width="60" height="60" rx="14" fill="#FFFFFF" stroke="#44403C" stroke-width="1.5"/>
+                <rect x="10" y="10" width="17" height="17" rx="4" fill="none" stroke="url(#quickqr-footer-grad)" stroke-width="3.5"/>
+                <rect x="15.2" y="15.2" width="6.6" height="6.6" rx="1.8" fill="url(#quickqr-footer-grad)"/>
+                <rect x="10" y="37" width="17" height="17" rx="4" fill="none" stroke="url(#quickqr-footer-grad)" stroke-width="3.5"/>
+                <rect x="15.2" y="42.2" width="6.6" height="6.6" rx="1.8" fill="url(#quickqr-footer-grad)"/>
+                <rect x="33" y="10" width="6.5" height="6.5" rx="1.6" fill="url(#quickqr-footer-grad)"/>
+                <rect x="47.5" y="10" width="6.5" height="6.5" rx="1.6" fill="url(#quickqr-footer-grad)"/>
+                <rect x="33" y="20.5" width="6.5" height="6.5" rx="1.6" fill="url(#quickqr-footer-grad)"/>
+                <rect x="47.5" y="22" width="6.5" height="6.5" rx="1.6" fill="url(#quickqr-footer-grad)"/>
+                <rect x="33" y="38.5" width="6.5" height="6.5" rx="1.6" fill="url(#quickqr-footer-grad)"/>
+                <rect x="47.5" y="38.5" width="6.5" height="6.5" rx="1.6" fill="url(#quickqr-footer-grad)"/>
+                <rect x="33" y="47.5" width="6.5" height="6.5" rx="1.6" fill="url(#quickqr-footer-grad)"/>
+                <rect x="41.5" y="47.5" width="6.5" height="6.5" rx="1.6" fill="url(#quickqr-footer-grad)"/>
+                <rect x="48.5" y="47.5" width="5.5" height="5.5" rx="1.5" fill="url(#quickqr-footer-grad)"/>
+                <path d="M15 48L29 33L36 39L52 16M41.5 16H52.5V27" fill="none" stroke="#FFFFFF" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M15 48L29 33L36 39L52 16M41.5 16H52.5V27" fill="none" stroke="url(#quickqr-footer-grad)" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <span class="footer-brand-text">
+              <strong>QUICK QR</strong>
+              <small>Generate. Share. Connect.</small>
+            </span>
+          </a>
+          <p class="footer-desc">
+            Create high-resolution custom QR codes with brand logos, 55+ templates, and retail barcodes instantly in your browser—100% free with zero tracking.
+          </p>
+          <div class="footer-trust-badges">
+            <span class="trust-chip">Client-Side Privacy</span>
+            <span class="trust-chip">Vector SVG &amp; PNG</span>
+            <span class="trust-chip">Unlimited Scans</span>
+          </div>
+        </div>
+
+        <!-- Column 2: Popular QR Tools -->
+        <div class="footer-col">
+          <h3 class="footer-heading">Popular QR Tools</h3>
+          <ul class="footer-link-list">
+            <li><button type="button" class="footer-link-btn" data-footer-category="url">Website URL QR</button></li>
+            <li><button type="button" class="footer-link-btn" data-footer-category="wifi">Wi-Fi QR Code</button></li>
+            <li><button type="button" class="footer-link-btn" data-footer-category="vcard">vCard &amp; Business Card</button></li>
+            <li><button type="button" class="footer-link-btn" data-footer-category="whatsapp">WhatsApp &amp; Social QR</button></li>
+            <li><button type="button" class="footer-link-btn" data-footer-category="upi">UPI &amp; Payment QR</button></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Generators & Studio -->
+        <div class="footer-col">
+          <h3 class="footer-heading">Generators &amp; Studio</h3>
+          <ul class="footer-link-list">
+            <li><button type="button" class="footer-link-btn" data-nav-action="logo-qr">Logo QR Studio</button></li>
+            <li><button type="button" class="footer-link-btn" data-nav-action="templates">55+ QR Templates</button></li>
+            <li><button type="button" class="footer-link-btn" data-nav-action="barcode">Barcode Maker (EAN / CODE128)</button></li>
+            <li><a href="#how-to-create" class="footer-link" data-nav-action="scroll">How to Scan &amp; Print</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 4: Resources & Guides -->
+        <div class="footer-col">
+          <h3 class="footer-heading">Resources &amp; Guides</h3>
+          <ul class="footer-link-list">
+            <li><a href="#faq" class="footer-link" data-nav-action="scroll">FAQ</a></li>
+            <li><button type="button" class="footer-link-btn" data-open-info-modal="print-guide-modal">Print Size Guide</button></li>
+            <li><button type="button" class="footer-link-btn" data-open-info-modal="privacy-modal">Privacy Policy</button></li>
+            <li><button type="button" class="footer-link-btn" data-open-info-modal="terms-modal">Terms of Use</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Bottom Legal Bar -->
+      <div class="footer-bottom">
+        <p>&copy; 2026 QUICK QR. All rights reserved.</p>
+        <p class="footer-tagline">Built for fast, free &amp; secure sharing</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Templates Gallery Modal (55+ Curated Templates) -->
+  <div id="templates-modal" class="studio-modal" role="dialog" aria-modal="true" aria-labelledby="templates-modal-title" hidden>
+    <div class="modal-backdrop" data-close-modal="templates-modal"></div>
+    <div class="modal-sheet glass-card">
+      <div class="modal-header">
+        <div>
+          <h2 id="templates-modal-title">56 Curated QR Templates</h2>
+          <p class="modal-sub">One-click style presets with colors, dots, eyes, and optional frames.</p>
+        </div>
+        <button type="button" class="btn-ghost-sm" data-close-modal="templates-modal" aria-label="Close templates gallery">Close</button>
+      </div>
+      <div class="modal-filters" id="template-filter-pills">
+        <button type="button" class="pill-btn active" data-tpl-filter="all">All (56)</button>
+        <button type="button" class="pill-btn" data-tpl-filter="pastel">Pastel AI</button>
+        <button type="button" class="pill-btn" data-tpl-filter="vibrant">Vibrant</button>
+        <button type="button" class="pill-btn" data-tpl-filter="minimal">Minimal</button>
+        <button type="button" class="pill-btn" data-tpl-filter="framed">Framed Badges</button>
+      </div>
+      <div id="all-templates-grid" class="modal-gallery-grid"></div>
+    </div>
+  </div>
+
+  <!-- Frames Library Modal (22 Frames) -->
+  <div id="frames-modal" class="studio-modal" role="dialog" aria-modal="true" aria-labelledby="frames-modal-title" hidden>
+    <div class="modal-backdrop" data-close-modal="frames-modal"></div>
+    <div class="modal-sheet glass-card">
+      <div class="modal-header">
+        <div>
+          <h2 id="frames-modal-title">22 QR Code Frames</h2>
+          <p class="modal-sub">Add a clean call-to-action frame around your QR code.</p>
+        </div>
+        <button type="button" class="btn-ghost-sm" data-close-modal="frames-modal" aria-label="Close frames gallery">Close</button>
+      </div>
+      <div id="all-frames-grid" class="modal-gallery-grid"></div>
+    </div>
+  </div>
+
+  <!-- Logotypes Modal (60+ App & Brand Icons) -->
+  <div id="logotypes-modal" class="studio-modal" role="dialog" aria-modal="true" aria-labelledby="logotypes-modal-title" hidden>
+    <div class="modal-backdrop" data-close-modal="logotypes-modal"></div>
+    <div class="modal-sheet glass-card logotypes-modal-box">
+      <div class="modal-header logotypes-modal-header">
+        <div>
+          <h2 id="logotypes-modal-title">Logotypes</h2>
+          <p class="modal-sub">Pick a brand or app logo to place in the center of your QR code.</p>
+        </div>
+        <button type="button" class="btn-ghost-sm" data-close-modal="logotypes-modal" aria-label="Close logotypes modal">&#10005;</button>
+      </div>
+      <div class="logotypes-modal-body">
+        <div class="logo-search-wrap">
+          <input id="logotypes-search" type="search" placeholder="Search 60+ logos (e.g. Spotify, Figma, PayPal, WhatsApp)..." aria-label="Search logos">
+        </div>
+        <div id="logotypes-accordions" class="logo-categories-stack"></div>
+      </div>
+      <div class="modal-footer logotypes-modal-footer">
+        <button type="button" class="btn-ghost-sm" data-close-modal="logotypes-modal">Cancel</button>
+        <button type="button" id="logotypes-apply-btn" class="btn-primary-sm">Apply</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Print Size Guide Modal -->
+  <div id="print-guide-modal" class="studio-modal" role="dialog" aria-modal="true" aria-labelledby="print-guide-title" hidden>
+    <div class="modal-backdrop" data-close-modal="print-guide-modal"></div>
+    <div class="modal-sheet glass-card info-modal-sheet">
+      <div class="modal-header">
+        <div>
+          <h2 id="print-guide-title">QR Code Print Size &amp; Scanning Guide</h2>
+          <p class="modal-sub">Recommended dimensions, formats, and contrast rules for reliable scans.</p>
+        </div>
+        <button type="button" class="btn-ghost-sm" data-close-modal="print-guide-modal" aria-label="Close print size guide">Close</button>
+      </div>
+      <div class="info-modal-body">
+        <p>Follow the <strong>10:1 distance-to-size rule</strong> (minimum QR width &asymp; scanning distance &divide; 10) and keep a clean white quiet zone around all four edges.</p>
+        <table class="info-modal-table">
+          <thead>
+            <tr>
+              <th>Use Case</th>
+              <th>Scan Distance</th>
+              <th>Minimum Size</th>
+              <th>Recommended Export</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Business Cards &amp; Stickers</td>
+              <td>15–25 cm</td>
+              <td>2.0 &times; 2.0 cm (0.8 in)</td>
+              <td>SVG or 1024px PNG</td>
+            </tr>
+            <tr>
+              <td>Menus, Flyers &amp; Table Tents</td>
+              <td>30–60 cm</td>
+              <td>3.5 &times; 3.5 cm (1.4 in)</td>
+              <td>SVG or 1024px PNG</td>
+            </tr>
+            <tr>
+              <td>Posters &amp; Storefront Windows</td>
+              <td>1–2 m</td>
+              <td>12 &times; 12 cm (5 in)</td>
+              <td>SVG (Vector)</td>
+            </tr>
+            <tr>
+              <td>Banners, Billboards &amp; Events</td>
+              <td>3–5+ m</td>
+              <td>35+ cm (14+ in)</td>
+              <td>SVG (Infinite Scale)</td>
+            </tr>
+          </tbody>
+        </table>
+        <h3>Best Practices</h3>
+        <p>Use <strong>SVG</strong> for any print job, keep foreground dots significantly darker than the background (4.5:1+ contrast), and select <strong>H (30%)</strong> error correction whenever placing a center brand logo.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Privacy Policy Modal -->
+  <div id="privacy-modal" class="studio-modal" role="dialog" aria-modal="true" aria-labelledby="privacy-modal-title" hidden>
+    <div class="modal-backdrop" data-close-modal="privacy-modal"></div>
+    <div class="modal-sheet glass-card info-modal-sheet">
+      <div class="modal-header">
+        <div>
+          <h2 id="privacy-modal-title">Privacy Policy — 100% Local Browser Generation</h2>
+          <p class="modal-sub">Your data never leaves your device.</p>
+        </div>
+        <button type="button" class="btn-ghost-sm" data-close-modal="privacy-modal" aria-label="Close privacy policy">Close</button>
+      </div>
+      <div class="info-modal-body">
+        <h3>Zero Server Uploads</h3>
+        <p>QUICK QR runs entirely client-side inside your web browser. URLs, Wi-Fi passwords, vCard contact fields, payment handles, uploaded logo images, and barcode values are never transmitted to or stored on any external server.</p>
+        <h3>Static, Permanent QR Codes</h3>
+        <p>Every QR code generated on QUICK QR encodes your destination or payload directly into the matrix without tracking redirects or analytics wrappers. Your codes never expire and carry zero scan limits.</p>
+        <h3>No Accounts or Tracking Cookies</h3>
+        <p>We do not require registration, logins, or personal information, and we do not use behavioral tracking cookies.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Terms of Use Modal -->
+  <div id="terms-modal" class="studio-modal" role="dialog" aria-modal="true" aria-labelledby="terms-modal-title" hidden>
+    <div class="modal-backdrop" data-close-modal="terms-modal"></div>
+    <div class="modal-sheet glass-card info-modal-sheet">
+      <div class="modal-header">
+        <div>
+          <h2 id="terms-modal-title">Terms of Use</h2>
+          <p class="modal-sub">Free for personal and commercial projects.</p>
+        </div>
+        <button type="button" class="btn-ghost-sm" data-close-modal="terms-modal" aria-label="Close terms of use">Close</button>
+      </div>
+      <div class="info-modal-body">
+        <h3>Free Personal &amp; Commercial Use</h3>
+        <p>All QR codes and barcodes generated with QUICK QR may be downloaded and used freely for personal, educational, and commercial print or digital projects with no attribution required.</p>
+        <h3>Content Responsibility &amp; Print Verification</h3>
+        <p>You are solely responsible for the accuracy and legality of the data you encode. Before mass printing, always test your exported QR code or barcode with multiple mobile cameras or scanners.</p>
+        <h3>Availability</h3>
+        <p>QUICK QR is provided &ldquo;as is&rdquo; without warranties of any kind. Brand logotypes included for convenience remain trademarks of their respective owners.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="app-toast" class="app-toast" role="status" aria-live="polite"></div>
+
+  <!-- Sleek Professional AI Cursor (Desktop Fine Pointer) -->
+  <div id="ai-cursor-ring" class="ai-cursor-ring" aria-hidden="true"></div>
+  <div id="ai-cursor-dot" class="ai-cursor-dot" aria-hidden="true"></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

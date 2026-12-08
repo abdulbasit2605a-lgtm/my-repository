@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="quickqr-grad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F97316"/>
+      <stop offset="52%" stop-color="#EA580C"/>
+      <stop offset="100%" stop-color="#FDBA74"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#FFFFFF" stroke="#F3E5D8" stroke-width="1.5"/>
+  <!-- Top-left finder square -->
+  <rect x="10" y="10" width="17" height="17" rx="4" fill="none" stroke="url(#quickqr-grad)" stroke-width="3.5"/>
+  <rect x="15.2" y="15.2" width="6.6" height="6.6" rx="1.8" fill="url(#quickqr-grad)"/>
+  <!-- Bottom-left finder square -->
+  <rect x="10" y="37" width="17" height="17" rx="4" fill="none" stroke="url(#quickqr-grad)" stroke-width="3.5"/>
+  <rect x="15.2" y="42.2" width="6.6" height="6.6" rx="1.8" fill="url(#quickqr-grad)"/>
+  <!-- QR data modules -->
+  <rect x="33" y="10" width="6.5" height="6.5" rx="1.6" fill="url(#quickqr-grad)"/>
+  <rect x="47.5" y="10" width="6.5" height="6.5" rx="1.6" fill="url(#quickqr-grad)"/>
+  <rect x="33" y="20.5" width="6.5" height="6.5" rx="1.6" fill="url(#quickqr-grad)"/>
+  <rect x="47.5" y="22" width="6.5" height="6.5" rx="1.6" fill="url(#quickqr-grad)"/>
+  <rect x="33" y="38.5" width="6.5" height="6.5" rx="1.6" fill="url(#quickqr-grad)"/>
+  <rect x="47.5" y="38.5" width="6.5" height="6.5" rx="1.6" fill="url(#quickqr-grad)"/>
+  <rect x="33" y="47.5" width="6.5" height="6.5" rx="1.6" fill="url(#quickqr-grad)"/>
+  <rect x="41.5" y="47.5" width="6.5" height="6.5" rx="1.6" fill="url(#quickqr-grad)"/>
+  <rect x="48.5" y="47.5" width="5.5" height="5.5" rx="1.5" fill="url(#quickqr-grad)"/>
+  <!-- Zigzag growth arrow white cutout -->
+  <path d="M15 48L29 33L36 39L52 16" fill="none" stroke="#FFFFFF" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M41.5 16H52.5V27" fill="none" stroke="#FFFFFF" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Zigzag growth arrow gradient stroke -->
+  <path d="M15 48L29 33L36 39L52 16" fill="none" stroke="url(#quickqr-grad)" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M41.5 16H52.5V27" fill="none" stroke="url(#quickqr-grad)" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
